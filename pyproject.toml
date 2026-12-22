@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stewardship"
+version = "0.1.0"
+description = "Auditable approval queue for merge/split/override decisions: four-eyes, roles, SLA, hash-chained audit (offline, stdlib only)."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.setuptools]
+packages = ["stewardship"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
